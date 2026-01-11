@@ -1,5 +1,7 @@
-# qrcode
+# QR Code Generator
 
-A wbtl.app tool.
+A QR code generator and scanner.
 
-Visit: https://qrcode.wbtl.app
+## Usage
+
+Open `dist/index.html` in a browser, or deploy the `dist/` folder to any static hosting service.
